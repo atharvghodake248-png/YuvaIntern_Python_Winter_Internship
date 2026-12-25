@@ -1,0 +1,9 @@
+﻿WEEK 1 - TESTING EVIDENCE
+
+1. Python Basics - Successful
+2. Calculator - 25 + 5 = 30.0
+3. Student Grading - Total: 436/500, Percentage: 87.2%, Grade: B
+4. Division by Zero - Error handled correctly
+5. Invalid Operator - Error handled correctly
+
+All five tests passed successfully.
